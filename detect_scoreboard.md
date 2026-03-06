@@ -7,6 +7,12 @@
 /scoreboard objectives add detect:place
 /execute as @a[scores={detect:place=1}] at @s run tell @s ブロックを設置
 ```
+
+## 検知
+- 検知は一部を除いて基本0か1かで判別します。
+  - 0はfalse
+  - 1はtrue
+
 | スコアボードID| 概要 | 補足 |
 | --- | --- | --- |
 | detect:login| ワールドに参加したときに検知します |
