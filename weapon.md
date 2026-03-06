@@ -8,4 +8,4 @@
 ```
 
 ### 補足
-- アイテム※1には鉱石アイテムが入る。(diamond , iron_ingot, netherite_ingot)
+- アイテム※1には鉱石アイテムまたは革が入る。(diamond , iron_ingot, netherite_ingot, leather)
