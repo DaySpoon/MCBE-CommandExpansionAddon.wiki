@@ -102,3 +102,6 @@ botを発言させます
 ```
 /bot-chat [セレクター(bot)] [テキスト]
 ```
+
+# /disconnect
+- [[disconnect]]コマンド参照
