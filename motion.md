@@ -24,3 +24,9 @@ OPベクトルの成分表示が(10,10,10)より、
 3. /motion [セレクター] direction [x成分] [y成分] [z成分] [対象のエンティティセレクター]
 4. /motion [セレクター] view_direction [x成分] [y成分] [z成分] [対象のエンティティセレクター]
 ```
+
+## 例
+- 無下限バリア
+```
+/execute as @p at @s run motion @e[r=6,rm=1,tag=!gojo] view_direction 1 1 1 @s 
+```
