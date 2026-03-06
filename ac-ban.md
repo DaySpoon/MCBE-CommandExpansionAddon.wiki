@@ -7,4 +7,4 @@
 > ワールドのかたは[[/ban]]コマンドをお使いください。
 
 ## 構文
-```/ac-ban [name|id|list]
+```/ac-ban [name|id|list]```
