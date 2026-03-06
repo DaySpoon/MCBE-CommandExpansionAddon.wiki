@@ -33,3 +33,7 @@
 | detect:kill|倒したときに検知します(プレイヤーのみ) |
 | detect:entity_kill|倒したときに検知します(エンティティ含む) |
 | detect:weather|天候が変わった時に検知します |`晴れ: previous = 0 または new = 0` `雨: previous = 1 または new = 1` `雷雨: previous = 2 または new = 2`|
+| detect:input_jump_pressed|ジャンプボタンの押し始めに検知 |
+| detect:input_jump_released|ジャンプボタンの離し始めに検知 |
+| detect:input_sneak_pressed|スニークボタンの押し始めに検知 |
+| detect:input_sneak_released|スニークボタンの離し始めに検知 |
