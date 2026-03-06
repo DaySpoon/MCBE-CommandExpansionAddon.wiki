@@ -25,14 +25,14 @@
 | input_jump| ジャンプボタンが入力中か |
 | input_sneak| スニークボタンが入力中か |
 | device| デバイスの種類 | ```デスクトップ = 0``` ```モバイル = 1``` ```コンソール = 2``` |
-| max_render_distance| 最大描画距離 |
-| memory_tier| メモリの優先度 |
-| graphics_mode| グラフィックモード |
+| max_render_distance| 最大描画距離 |最大描画距離の値|
+| memory_tier| メモリの優先度 |値が高いほど優先度が高い|
+| graphics_mode| グラフィックモード |`シンプル = 0` `遅延 = 1` `ファンシー = 2` `レイトレーシング = 3`
 | slot| 選択中のスロット番号 |
-| location| 現在いる座標(x,y,z)|それぞれのスコアボード(`detect:x`)|
-| command_permission_level|コマンド権限レベル|
-| player_permission_level|プレイヤー権限レベル|
-| dimension|現在いるディメンション|
+| location| 現在いる座標(x,y,z)|それぞれのスコアボード(`detect:x`,`detect:y`,`detect:z`)が管理|
+| command_permission_level|コマンド権限レベル|値が高いほど権限レベルが高い
+| player_permission_level|プレイヤー権限レベル|`ビジター = 0` `メンバー = 1` `オペレーター = 2` `カスタム = 3`
+| dimension|現在いるディメンション|`ネザー = 0` `オーバーワールド = 1` `エンド = 2`
 | total_exp|総経験値数|
 | total_level|総レベル数|
 | light|現在いる座標での光源レベル|
