@@ -40,6 +40,7 @@ Command Expansion wikiへようこそ。
 - [/maxhealth](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/maxhealth)
 - [/summonitem](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/summonitem)
 - [/nametag](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/nametag)
+- [/item](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/item)
 # その他
 - [/lead](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lead)
 - [/lookat](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lookat)
