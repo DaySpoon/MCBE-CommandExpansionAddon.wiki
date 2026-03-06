@@ -60,9 +60,15 @@ botのその他操作を開始します。
 ## 構文
 ```
 1. /bot-start [セレクター(bot)] build [使用するスロット]
-1. /bot-start [セレクター(bot)] build [使用するスロット]
-1. /bot-start [セレクター(bot)] build [使用するスロット]
-1. /bot-start [セレクター(bot)] build [使用するスロット]
+2. /bot-start [セレクター(bot)] fly
+3. /bot-start [セレクター(bot)] glide
+4. /bot-start [セレクター(bot)] jump
+5. /bot-start [セレクター(bot)] sneak
+6. /bot-start [セレクター(bot)] swim
+7. /bot-start [セレクター(bot)] interact
+8. /bot-start [セレクター(bot)] respawn
+9. /bot-start [セレクター(bot)] use_item_in_slot [使用するスロット]
+10. /bot-start [セレクター(bot)] use_item_in_slot_on_block [使用するスロット] [ブロック座標 x y z]
 ```
 
 # /bot-stop
@@ -70,7 +76,15 @@ botの操作をstopします。
 
 ## 構文
 ```
-/bot-stop [セレクター(bot)] [move|move_relative] [x方向] [y方向]
+1. /bot-stop [セレクター(bot)] build
+2. /bot-stop [セレクター(bot)] flying
+3. /bot-stop [セレクター(bot)] gliding
+4. /bot-stop [セレクター(bot)] sneaking
+5. /bot-stop [セレクター(bot)] swimming
+6. /bot-stop [セレクター(bot)] interacting
+7. /bot-stop [セレクター(bot)] moving
+8. /bot-stop [セレクター(bot)] breaking_block
+9. /bot-start [セレクター(bot)] using_item
 ```
 
 # /bot-give
@@ -78,7 +92,7 @@ botにアイテムを与えます
 
 ## 構文
 ```
-/bot-give [セレクター(bot)] [move|move_relative] [x方向] [y方向]
+/bot-give [セレクター(bot)] [スロット] [アイテム] [個数]
 ```
 
 # /bot-chat
@@ -86,5 +100,5 @@ botを発言させます
 
 ## 構文
 ```
-/bot-chat [セレクター(bot)] [move|move_relative] [x方向] [y方向]
+/bot-chat [セレクター(bot)] [テキスト]
 ```
