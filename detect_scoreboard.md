@@ -3,17 +3,21 @@
 
 | スコアボードID| 概要 | 補足 |
 | --- | --- | --- |
-| detect:login|  |
-| detect:spawn|  |
-| detect:chat|  |
-| detect:keys|  |
-| detect:swing|  |
-| detect:item_drop| |
-| detect:chest_use| |
-| detect:pickup| |
-| detect:item_use| |
-| detect:attack_entity| |
-| detect:break| |
-| detect:break| |
-| detect:break| |
-| detect:break| |
+| detect:login| ワールドに参加したときに検知します |
+| detect:spawn| スポーンしたときに検知します |
+| detect:chat| チャットでメッセージを送った時に検知します |
+| detect:keys| WASD,Jump,Sneakいずれかのキーを押したときに検知します |スコアの値は`2000000`で管理。一番左の0から順に`W`,`A`,`S`,`D`,`Jump`,`Sneak`
+| detect:swing| 腕を振った時に検知します |
+| detect:item_drop|アイテムをドロップしたときに検知します |
+| detect:chest_use|チェストを使った時に検知します |
+| detect:pickup|アイテムを拾った時に検知します |
+| detect:item_use|アイテムを使用したときに検知します |
+| detect:attack_entity|エンティティを攻撃したときに検知します |
+| detect:break|ブロックを破壊したときに検知します |
+| detect:place|ブロックを設置したときに検知します |
+| detect:interact_block|ブロックにインタラクトしたときに検知します |
+| detect:interact_entity|エンティティにインタラクトしたときに検知します |
+| detect:dead|死んだときに検知します(プレイヤーのみ) |
+| detect:kill|倒したときに検知します(プレイヤーのみ) |
+| detect:entity_kill|倒したときに検知します(エンティティ含む) |
+| detect:weather|天候が変わった時に検知します |`晴れ: previous = 0 または new = 0` `雨: previous = 1 または new = 1` `雷雨: previous = 2 または new = 2`
