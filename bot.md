@@ -29,7 +29,7 @@ botを動かします。
 ```
 
 # /bot-location
-botを動かします。
+指定した地点を基にbotを操作します。
 
 ## 構文
 ```
@@ -44,25 +44,29 @@ botを動かします。
 ```
 
 # /bot-target
-botを動かします。
+指定したエンティティを基にbotを操作します。
 
 ## 構文
 ```
 1. /bot-target [セレクター(bot)] attack_entity [別のセレクター]
-1. /bot-target [セレクター(bot)] attack_entity [別のセレクター]
-1. /bot-target [セレクター(bot)] attack_entity [別のセレクター]
+2. /bot-target [セレクター(bot)] interact_entity [別のセレクター]
+3. /bot-target [セレクター(bot)] lookat_entity [別のセレクター]
+4. /bot-target [セレクター(bot)] navigate_to_entity [別のセレクター]
 ```
 
 # /bot-start
-botを動かします。
+botのその他操作を開始します。
 
 ## 構文
 ```
-/bot-start [セレクター(bot)] [move|move_relative] [x方向] [y方向]
+1. /bot-start [セレクター(bot)] build [使用するスロット]
+1. /bot-start [セレクター(bot)] build [使用するスロット]
+1. /bot-start [セレクター(bot)] build [使用するスロット]
+1. /bot-start [セレクター(bot)] build [使用するスロット]
 ```
 
 # /bot-stop
-botを動かします。
+botの操作をstopします。
 
 ## 構文
 ```
@@ -70,7 +74,7 @@ botを動かします。
 ```
 
 # /bot-give
-botを動かします。
+botにアイテムを与えます
 
 ## 構文
 ```
@@ -78,7 +82,7 @@ botを動かします。
 ```
 
 # /bot-chat
-botを動かします。
+botを発言させます
 
 ## 構文
 ```
