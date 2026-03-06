@@ -3,9 +3,11 @@
 
 | スコアボードID| 概要 | 補足 |
 | --- | --- | --- |
-| detect:| スニークしているか |
-| swim| 泳いでいるか |
-| climb| 登っているか(梯子やツタ) |
-| sprint| 走っているか |
-| ground| 地面に着いているか |
-| inwater| 水の中にいるか |
+| detect:login|  |
+| detect:spawn|  |
+| detect:chat|  |
+| detect:keys|  |
+| detect:swing|  |
+| detect:item_drop| |
+| detect:item_drop| |
+| detect:item_drop| |
