@@ -24,9 +24,10 @@ Command Expansion wikiへようこそ。
 - [/fire]()
 - [/extinguishfire]()
 - [/despawn]()
-# テレポート系
+# テレポート・外部系
 - [/dimensiontp]()
 - [/swap]()
+- [/transfers]()
 # 描画系
 - [/client-particle]()
 - [/draw]()
