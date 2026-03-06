@@ -34,13 +34,6 @@ Command Expansion wikiへようこそ。
 - [/cleardraw](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/cleardraw)
 # bot系
 - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot)
-- [/bot-move](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot-move)
-- [/bot-location](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot-location)
-- [/bot-target](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/target)
-- [/bot-give](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/give)
-- [/bot-chat](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/chat)
-- [/bot-start](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/start)
-- [/bot-stop](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/stop)
 # 変更・生成系
 - [/explode](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/explode)
 - [/maxhealth](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/maxhealth)
