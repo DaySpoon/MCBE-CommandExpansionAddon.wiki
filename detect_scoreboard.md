@@ -9,5 +9,11 @@
 | detect:keys|  |
 | detect:swing|  |
 | detect:item_drop| |
-| detect:item_drop| |
-| detect:item_drop| |
+| detect:chest_use| |
+| detect:pickup| |
+| detect:item_use| |
+| detect:attack_entity| |
+| detect:break| |
+| detect:break| |
+| detect:break| |
+| detect:break| |
