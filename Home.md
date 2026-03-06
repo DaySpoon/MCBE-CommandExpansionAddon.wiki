@@ -26,7 +26,7 @@ Command Expansion wikiへようこそ。
 - [/despawn]()
 # テレポート系
 - [/dimensiontp]()
-- [/swap]
+- [/swap]()
 # 描画系
 - [/client-particle]()
 - [/draw]()
