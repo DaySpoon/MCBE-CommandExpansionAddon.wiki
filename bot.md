@@ -5,7 +5,7 @@ botはプレイヤーと同等の扱いで、コマンドから様々な動き�
 
 - 目次
   - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot)
-  - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot)
+  - [/bot-move](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot-move)
   - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot)
   - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot)
 # /bot
@@ -15,6 +15,3 @@ botを呼び出します。
 ```
 /bot [召喚位置] [名前] [ゲームモード] [自動的にリスポーンするか]
 ```
-
-## 補足
-- 全ての線、図形がクリアされます。
