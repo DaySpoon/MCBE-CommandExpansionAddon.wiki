@@ -6,7 +6,7 @@
 | detect:login| ワールドに参加したときに検知します |
 | detect:spawn| スポーンしたときに検知します |
 | detect:chat| チャットでメッセージを送った時に検知します |
-| detect:keys| WASD,Jump,Sneakいずれかのキーを押したときに検知します |スコアの値は`2000000`で管理。一番左の0から順に`W`,`A`,`S`,`D`,`Jump`,`Sneak`
+| detect:keys| WASD,Jump,Sneakいずれかのキーを押したときに検知します |スコアの値は`2000000`で管理。一番左の0から順に`W`,`A`,`S`,`D`,`Jump`,`Sneak`|
 | detect:swing| 腕を振った時に検知します |
 | detect:item_drop|アイテムをドロップしたときに検知します |
 | detect:chest_use|チェストを使った時に検知します |
@@ -20,4 +20,4 @@
 | detect:dead|死んだときに検知します(プレイヤーのみ) |
 | detect:kill|倒したときに検知します(プレイヤーのみ) |
 | detect:entity_kill|倒したときに検知します(エンティティ含む) |
-| detect:weather|天候が変わった時に検知します |`晴れ: previous = 0 または new = 0` `雨: previous = 1 または new = 1` `雷雨: previous = 2 または new = 2`
+| detect:weather|天候が変わった時に検知します |`晴れ: previous = 0 または new = 0` `雨: previous = 1 または new = 1` `雷雨: previous = 2 または new = 2`|
