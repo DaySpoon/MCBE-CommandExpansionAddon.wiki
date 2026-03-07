@@ -12,6 +12,7 @@ botはプレイヤーと同等の扱いで、コマンドから様々な動き�
   - [/bot-stop](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot-stop)
   - [/bot-give](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot-give)
   - [/bot-chat](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#bot-chat)
+  - [/disconnect](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot#disconnect)
 # /bot
 botを呼び出します。
 
