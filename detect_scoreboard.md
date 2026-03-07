@@ -37,3 +37,12 @@
 | detect:input_jump_released|ジャンプボタンの離し始めに検知 |
 | detect:input_sneak_pressed|スニークボタンの押し始めに検知 |
 | detect:input_sneak_released|スニークボタンの離し始めに検知 |
+| detect:getoff|乗るのを止めたときに検知 |
+| detect:getoff_entity|乗り物側を検知 |
+| detect:ride|乗ったときに検知 |
+| detect:ride_entity|乗り物側を検知 |
+| detect:xp_change|経験値数が変動したときに検知 |
+| detect:xp_change_num|経験値数が変動したときに検知 | 変動数をスコアに代入します
+| detect:fishing| 釣りをしたときに検知 |
+| detect:fishing_result| 釣りが成功したか検知 |
+| detect:fishing_item| 釣られたアイテム側を検知 |
