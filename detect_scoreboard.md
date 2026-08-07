@@ -46,3 +46,4 @@
 | detect:fishing| 釣りをしたときに検知 |
 | detect:fishing_result| 釣りが成功したか検知 |
 | detect:fishing_item| 釣られたアイテム側を検知 | `成功 = 1` `失敗 = 0` `デフォルト = -1`
+| detect:healing| 回復したエンティティを検知 |
