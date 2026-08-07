@@ -44,5 +44,6 @@ Command Expansion wikiへようこそ。
 - [/nametag](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/nametag)
 - [/item](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/item)
 ## その他
+- [/ping](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/ping)
 - [/lead](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lead)
 - [/lookat](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lookat)
