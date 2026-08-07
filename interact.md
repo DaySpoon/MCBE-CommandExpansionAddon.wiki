@@ -22,3 +22,4 @@
 | minecraft:item_drop| アイテムのドロップ |
 | minecraft:item_use| アイテムの使用 |
 | minecraft:pickup| アイテムの拾い上げ |
+| minecraft:healing| 回復 |
