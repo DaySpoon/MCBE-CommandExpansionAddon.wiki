@@ -3,7 +3,7 @@ Command Expansion wikiへようこそ。
 ## システムパック(必要なコマンド・機能のみを導入する設定)
 - [システムパック機能](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%AE%E3%83%91%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A)
 ## データ引継ぎ
-- [データ引継ぎ機能]()
+- [データ引継ぎ機能](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E5%BC%95%E7%B6%99%E3%81%8E%E6%A9%9F%E8%83%BD)
 ## 検知系
 - [検知スコアボードリスト](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/detect_scoreboard)
 - [/detect](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/detect)
