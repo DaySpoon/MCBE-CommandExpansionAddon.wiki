@@ -54,3 +54,10 @@
 | detect:entity_container_closed_entity| コンテナが閉じられたときに検知 |
 | detect:entity_container_opened| コンテナを開けたときに検知 |
 | detect:entity_container_opened_entity| コンテナが開けられたときに検知 |
+| detect:taming| 飼い慣らしたときに検知 |
+| detect:tamed_entity| 飼い慣らされたときに検知 |
+| detect:explosion| 爆発したときに検知 |
+| detect:start_breaking_block
+| detect:
+| detect:
+| detect:
