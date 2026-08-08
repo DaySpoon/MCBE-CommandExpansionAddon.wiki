@@ -7,7 +7,7 @@ Command Expansion wikiへようこそ。
 - [/detect](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/detect)
 ## 荒らし対策系
 - [/get](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/get)
-- [/q-ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/q--ban)
+- [/q-ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/q-ban)
 - [/ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/ban)
 - [/unban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/unban)
 ## 便利系
