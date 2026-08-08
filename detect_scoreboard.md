@@ -57,7 +57,31 @@
 | detect:taming| 飼い慣らしたときに検知 |
 | detect:tamed_entity| 飼い慣らされたときに検知 |
 | detect:explosion| 爆発したときに検知 |
-| detect:start_breaking_block
-| detect:
-| detect:
-| detect:
+| detect:start_breaking_block|ブロックを破壊し始めたときに検知
+| detect:entity_hit_block|エンティティがブロックを殴ったときに検知
+| detect:entity_hit_entity|エンティティがエンティティを殴った時に検知
+| detect:entity_hit_entity_target|エンティティが殴られたときに検知
+| detect:projectile_hit_block|投擲物がブロックに当たったときに検知
+| detect:projectile_hit_block_source|(打ったエンティティを検知)
+| detect:projectile_hit_entity|投擲物がエンティティに当たったときに検知
+| detect:projectile_hit_entity_source|(打ったエンティティを検知)
+| detect:projectile_hit_entity_hit|(当たったエンティティを検知)
+| detect:item_drop_v2|エンティティがアイテムをドロップしたときに検知
+| detect:item_drop_v2_item|(ドロップしたアイテムを検知)
+| detect:start_sneaking|スニークし始めたときに検知
+| detect:stop_sneaking|スニークを止めたときに検知
+| detect:inventory_item_change|インベントリ内のアイテムに何か変更を加えたときに検知
+| detect:use_nametag|名札を使用したときに検知
+| detect:use_nametag_entity|(名札をつけられたエンティティを検知)
+| detect:tripwire_trip|トリップワイヤーを作動したエンティティを検知
+| detect:targetblcok_hit|ターゲットブロックにヒットさせたエンティティを検知
+| detect:button_push|ボタンを押したエンティティを検知
+| detect:lever_action|レバーを動かしたエンティティを検知
+| detect:lever_action_on|レバーをONにしたエンティティを検知
+| detect:lever_action_off|レバーをOFFにしたエンティティを検知
+| detect:item_complete_use|アイテムを長押し使用したときに検知
+| detect:item_release_use|弓やクロスボウを溜めて解放したときに検知
+| detect:item_start_use|アイテムを溜め始めたときに検知
+| detect:item_start_use_on|ブロックに対してアイテムを溜め始めたときに検知
+| detect:item_stop_use|アイテムを溜め終えたときに検知
+| detect:item_stop_use_on|ブロックに対してアイテムを溜め始めたときに検知
