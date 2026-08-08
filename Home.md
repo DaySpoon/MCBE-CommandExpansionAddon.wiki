@@ -1,5 +1,7 @@
 Command Expansion wikiへようこそ。
 このwikiでは、本アドオンの機能・コマンドの使い方、紹介をしていきます。
+## アプデ情報
+- [V2.0アプデ](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/V2.0%E3%82%A2%E3%83%97%E3%83%87%E3%81%BE%E3%81%A8%E3%82%81)
 ## システムパック(必要なコマンド・機能のみを導入する設定)
 - [システムパック機能](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/%E3%82%A2%E3%83%89%E3%82%AA%E3%83%B3%E3%81%AE%E3%83%91%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A)
 ## データ引継ぎ
