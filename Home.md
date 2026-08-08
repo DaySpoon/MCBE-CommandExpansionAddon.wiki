@@ -8,7 +8,7 @@ Command Expansion wikiへようこそ。
 ## 荒らし対策系
 - [/get](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/get)
 - [/queue-ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/queue%E2%80%90ban)
-- [/q-ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/q-ban)
+- [/q-ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/q%E2%80%90ban)
 - [/ban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/ban)
 - [/unban](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/unban)
 ## 便利系
