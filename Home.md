@@ -31,10 +31,12 @@ Command Expansion wikiへようこそ。
 - [/dimensiontp](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/dimensiontp)
 - [/swap](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/swap)
 - [/transfers](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/transfers)
+- [/worldproperty](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/worldproperty)
 ## 描画系
 - [/client-particle](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/client-particle)
 - [/draw](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/draw)
 - [/cleardraw](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/cleardraw)
+- [/textprimitive](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/textprimitive)
 ## bot系
 - [/bot](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/bot)
 - [/disconnect](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/disconnect)
@@ -46,5 +48,6 @@ Command Expansion wikiへようこそ。
 - [/item](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/item)
 ## その他
 - [/ping](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/ping)
+- [/seed](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/seed)
 - [/lead](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lead)
 - [/lookat](https://github.com/DaySpoon/MCBE-CommandExpansionAddon/wiki/lookat)
